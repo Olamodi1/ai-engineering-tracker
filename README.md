@@ -2,7 +2,7 @@
 
 A personal progress dashboard for [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch): 20 phases, 542 lessons.
 
-**Live site:** https://olamodi1.github.io/ai-engineering-tracker/
+**Live site:** https://olamodi.com/ai-engineering-tracker/
 
 ## What it does
 
